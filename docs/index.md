@@ -2,7 +2,9 @@
 
 Web Mining and Applied NLP | Project 03 | Example Report
 
-## Overview
+## Example Project
+
+### Overview
 
 This project introduces exploratory analysis
 of text corpora.
@@ -18,7 +20,7 @@ structure in text can be studied
 before applying statistical language models
 or machine learning.
 
-## Tools and Methods
+### Tools and Methods
 
 The project uses:
 
@@ -40,7 +42,7 @@ dogs, cats, cars, and trucks.
 The analysis compares vocabulary across categories
 and examines which words appear near one another.
 
-## Verification
+### Verification
 
 A successful execution displays:
 
@@ -55,6 +57,22 @@ bigram frequencies, and visualizations.
 
 Automated tests provide additional verification
 of the project's expected behavior.
+
+### Interpretation
+
+Word frequencies provide information
+about the vocabulary of a corpus.
+
+Category comparisons reveal differences
+in how words are distributed across documents.
+
+Co-occurrence and bigrams provide additional
+information about local word context.
+
+These concepts help establish an understanding
+of distributional language patterns
+used in statistical NLP,
+word embeddings, and modern language models.
 
 ## Perform Initial Technical Modification
 
@@ -81,21 +99,38 @@ Replace this with a description of what you observed after making the change.
 Did it match your prediction?
 Briefly explain.
 
-## Interpretation
+## Custom Project
 
-Word frequencies provide information
-about the vocabulary of a corpus.
+Complete the sections that fit this project.
+Leave the others for later.
 
-Category comparisons reveal differences
-in how words are distributed across documents.
+### Question
 
-Co-occurrence and bigrams provide additional
-information about local word context.
+Replace this with what you wanted to learn from the text.
 
-These concepts help establish an understanding
-of distributional language patterns
-used in statistical NLP,
-word embeddings, and modern language models.
+### Source
+
+Replace this with where the text came from and who wrote it.
+
+### Acquisition and Validation
+
+Replace this with how you collected the text and checked its structure.
+
+### Cleaning
+
+Replace this with your cleaning decisions and what they removed.
+
+### Exploration
+
+Replace this with the tokens, patterns, or measures you examined.
+
+### Findings
+
+Replace this with what you found. Include a chart or word cloud.
+
+### Limitations
+
+Replace this with what the results cannot tell you.
 
 ## Documentation Index
 

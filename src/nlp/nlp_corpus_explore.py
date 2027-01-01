@@ -315,7 +315,7 @@ print("- Co-occurrence reveals contextual relationships between words.")
 print("- Bigrams capture local structure beyond single tokens.")
 print("- Patterns emerge before any machine learning is applied.")
 
-print("\nYOURNAME SPECIFIC OBSERVATIONS:")
+print("\nPROJECT OBSERVATIONS:")
 print("TODO")
 
 
