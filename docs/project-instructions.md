@@ -1,19 +1,17 @@
 # Project Instructions
 
+Use with the [EPIC Workflows](https://professional-analytics.github.io/epic/).
+If your machine is not ready, complete [Setup](https://professional-analytics.github.io/setup/) first.
+
 ## Goal
 
 Apply **exploratory text analysis** to investigate
 vocabulary patterns, category differences,
 and relationships between words.
 
-## A. Set Up Machine
+## Explore the Example Project
 
-Complete [Workflow A: Set Up Machine](https://denisecase.github.io/pro-analytics-02/workflow-a-set-up-machine/)
-if your machine is not ready.
-
-## B. Explore Example Project
-
-Follow [Workflow B: Explore Example Project](https://denisecase.github.io/pro-analytics-02/workflow-b-explore-example-project/).
+Follow [E. Explore](https://professional-analytics.github.io/epic/explore/).
 
 Explore how the example:
 
@@ -28,32 +26,23 @@ Explore how the example:
 Consider what frequency and co-occurrence
 reveal about relationships between words.
 
-## C. Start New Project
+## Perform a First Technical Modification
 
-Follow [Workflow C: Start New Project](https://denisecase.github.io/pro-analytics-02/workflow-c-start-new-project/).
+Follow [P. Perform](https://professional-analytics.github.io/epic/perform/).
 
 IMPORTANT: New repository name:
 **nlp-03-text-exploration-custom**.
 
 VERIFY: You have completed git add-commit-push to GitHub at least twice.
 
-## D. Apply Skills
-
-Follow [Workflow D: Apply Skills](https://denisecase.github.io/pro-analytics-02/workflow-d-apply-skills/).
-
-**Your problem:** Investigate vocabulary differences
-between categories of text documents.
-
-Create a new labeled corpus on a topic of interest.
-
-### Progression 1. Your Project Works Like the Example
+### Your Project Works Like the Example
 
 Ensure your new custom project runs like the example.
 
 Verify that key files have been updated to use **your GitHub account** and
 the **new custom repository name**.
 
-### Progression 2. Make a Technical Modification
+### Make a Technical Modification
 
 Change the context window size.
 
@@ -65,7 +54,14 @@ how the co-occurring words change.
 Explain what the window size controls
 and how it affects the results.
 
-### Progression 3. Apply to a New Problem
+## Implement a Custom Project (Using These Techniques)
+
+Follow [I. Implement](https://professional-analytics.github.io/epic/implement/).
+
+**Your problem:** Investigate vocabulary differences
+between categories of text documents.
+
+Create a new labeled corpus on a topic of interest.
 
 Apply the same text exploration process
 to your own labeled corpus.
@@ -89,9 +85,9 @@ and what cannot be concluded from frequency counts alone.
 The goal is to reuse the same analytical techniques
 on a new corpus and interpret the results.
 
-## E. Finalize Project
+## Communicate Results Professionally
 
-Follow [Workflow E: Finalize Project](https://denisecase.github.io/pro-analytics-02/workflow-e-finalize/).
+Follow [C. Communicate](https://professional-analytics.github.io/epic/communicate/).
 
 Use `docs/index.md` to report:
 
@@ -115,7 +111,7 @@ Include a clickable link to your repository and artifacts.
 - [ ] The `src/nlp` folder reflects your authorship and custom work.
 - [ ] Your new corpus and categories are used throughout the analysis.
 - [ ] All necessary commands are provided and work successfully.
-- [ ] Links to the Professional Python Guide (pro-analytics-02) remain unchanged.
+- [ ] Links to the EPIC Workflows remain unchanged.
 - [ ] Commit history shows **at least** the git add-commit-push history required in the instructions.
 
 ---
